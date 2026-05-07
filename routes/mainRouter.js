@@ -1,5 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const userController = require('../controllers/userController');
+const placeController = require('../controllers/placeController');
+
+router.get('/', placeController.getMarker);
 
 module.exports = router;
